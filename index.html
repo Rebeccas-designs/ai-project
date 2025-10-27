@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rock Music — Autumn Vibes Edition</title>
+  <style>
+    :root {
+      --bg: #f8f3ec;
+      --card: #fff8f0;
+      --accent: #5a2e0f;
+      --muted: #8b6b4f;
+      --highlight: #d97706;
+      --gap: 24px;
+      --max-width: 1100px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg), #f3e2cc 120%);
+      color: var(--accent);
+      line-height: 1.6;
+      padding: 32px 16px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .page {
+      width: 100%;
+      max-width: var(--max-width);
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(90, 46, 15, 0.15);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 60vh;
+    }
+
+    header.site-header {
+      padding: 24px;
+      background: linear-gradient(90deg, #7c2d12, #b45309);
+      color: #fffaf2;
+    }
+
+    header .title {
+      margin: 0;
+      font-size: 1.7rem;
+      letter-spacing: 0.3px;
+    }
+
+    header .subtitle {
+      margin: 6px 0 0;
+      font-size: 0.95rem;
+      color: rgba(255, 250, 242, 0.9);
+    }
+
+    main.site-main {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--gap);
+    }
+
+    @media (max-width: 780px) {
+      main.site-main {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .column {
+      background: linear-gradient(180deg, #fff8f0, #f7ede0);
+      border-radius: 10px;
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(139, 107, 79, 0.1);
+      border: 1px solid rgba(139, 107, 79, 0.2);
+      position: relative;
+    }
+
+    h2.col-heading {
+      margin-top: 0;
+      font-size: 1.1rem;
+      color: var(--highlight);
+      border-bottom: 2px solid var(--highlight);
+      padding-bottom: 4px;
+    }
+
+    p {
+      margin: 0 0 12px 0;
+    }
+
+    img.guitar-image {
+      float: right;
+      width: 45%;
+      margin: 0 0 12px 18px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(90, 46, 15, 0.25);
+    }
+
+    footer.site-footer {
+      margin-top: auto;
+      padding: 18px 24px;
+      background: linear-gradient(90deg, #92400e, #78350f);
+      color: #fff7ed;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .site-footer small {
+      color: #fde68a;
+      opacity: 0.9;
+    }
+
+    .credits {
+      font-size: 0.9rem;
+      color: #ffedd5;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="page" role="document" aria-label="Rock music overview">
+    <header class="site-header" role="banner">
+      <h1 class="title">Rock Music — Autumn Vibes Edition</h1>
+      <p class="subtitle">A warm-toned reflection on the roots, energy, and enduring spirit of rock music.</p>
+    </header>
+
+    <main class="site-main" role="main">
+      <section class="column" aria-labelledby="col1-heading">
+        <h2 id="col1-heading" class="col-heading">Origins & Early Evolution</h2>
+
+        <img src="A_photograph_showcases_an_electric_guitar_with_a_c.png" 
+             alt="Custom electric guitar with autumn tones" 
+             class="guitar-image" />
+
+        <p><strong>Roots in rhythm and blues:</strong> Rock music began as a blend of rhythm & blues, country, and gospel in the mid-20th century. Early performers used amplified guitars and powerful backbeats to express freedom, individuality, and youthful rebellion.</p>
+
+        <p><strong>The 1950s explosion:</strong> Artists like Chuck Berry and Little Richard set the stage for a musical revolution. Their lively performances and electrifying sound gave voice to a generation eager for change, transforming rock into a defining symbol of postwar culture.</p>
+
+        <p><strong>Expanding artistry:</strong> As rock evolved, the album replaced the single as the ultimate artistic statement. Musicians began exploring themes of love, protest, and self-expression—laying the foundation for rock's many future transformations.</p>
+      </section>
+
+      <section class="column" aria-labelledby="col2-heading">
+        <h2 id="col2-heading" class="col-heading">Styles, Impact, & Legacy</h2>
+
+        <p><strong>Diverse branches:</strong> The sound of rock split into countless styles—psychedelic, punk, metal, and indie—each bringing a unique rhythm and message. This constant reinvention mirrors the changing seasons, yet rock's essence always remains unmistakably bold.</p>
+
+        <p><strong>Cultural influence:</strong> Beyond its sound, rock shaped fashion, language, and politics. From Woodstock to MTV, its energy connected generations and became a soundtrack for social movements and personal freedom alike.</p>
+
+        <p><strong>Lasting resonance:</strong> Today, even as trends shift, rock continues to inspire musicians around the world. Its raw emotion and rebellious edge echo like the crisp air of autumn—vibrant, nostalgic, and ever-alive.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="credits">
+        <strong>Rock Music — Fall Reflections</strong>
+        <div class="muted">An homage to timeless sounds and seasonal moods.</div>
+      </div>
+      <small aria-hidden="true">© <span id="year"></span> Rock Notes</small>
+    </footer>
+  </div>
+
+  <script>
+    (function(){ document.getElementById('year').textContent = new Date().getFullYear(); })();
+  </script>
+</body>
+</html>
